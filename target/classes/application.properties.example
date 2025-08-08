@@ -1,0 +1,3 @@
+server.port=8080
+spring.data.mongodb.uri=mongodb://usuario:password@IP-MONGO:27017/basededatos
+jwt.secret=SECRET_KEY_AQUI
